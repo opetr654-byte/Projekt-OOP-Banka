@@ -1,0 +1,15 @@
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\bin\Debug\net10.0\ProjektOOP_Banka.exe
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\bin\Debug\net10.0\ProjektOOP_Banka.deps.json
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\bin\Debug\net10.0\ProjektOOP_Banka.runtimeconfig.json
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\bin\Debug\net10.0\ProjektOOP_Banka.dll
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\bin\Debug\net10.0\ProjektOOP_Banka.pdb
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.AssemblyInfoInputs.cache
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.AssemblyInfo.cs
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.csproj.CoreCompileInputs.cache
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.dll
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\refint\ProjektOOP_Banka.dll
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.pdb
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektOOP_Banka.genruntimeconfig.cache
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ref\ProjektOOP_Banka.dll
+C:\Users\kupco\source\repos\ProjektOOP_Banka\ProjektOOP_Banka\obj\Debug\net10.0\ProjektO.8A53543F.Up2Date
